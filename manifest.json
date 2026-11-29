@@ -1,4 +1,54 @@
+
 {
   "version": 1,
-  "sounds": []
+  "sounds": [
+    {
+      "id": "youthful-elf-in-the-dark-world",
+      "name": "Youthful Elf in the Dark World",
+      "category": "Music",
+      "file": "cm2-1419a6f00b8c3f45a1d1__07-youthful-elf-in-the-dark-world.ogg",
+      "duration": 72,
+      "bytes": 3189097,
+      "license": "CC0-1.0",
+      "source": "OpenGameArt",
+      "author": "Ragnar Random",
+      "sha256": "1419a6f00b8c3f45a1d1afae31a250d01374fe6557b08bcd20ba309755b2885c"
+    },
+    {
+      "id": "low-down",
+      "name": "Low Down",
+      "category": "Impact",
+      "file": "lowDown.ogg",
+      "duration": 1,
+      "bytes": 5956,
+      "license": "CC0-1.0",
+      "source": "Kenney Digital Audio",
+      "author": "Kenney",
+      "sha256": "e0215fcfd8b9d7877f74d5c46b239a13d7db0d25998da97b80404931ef9eef5d"
+    },
+    {
+      "id": "low-random",
+      "name": "Low Random",
+      "category": "Impact",
+      "file": "lowRandom.ogg",
+      "duration": 1,
+      "bytes": 5416,
+      "license": "CC0-1.0",
+      "source": "Kenney Digital Audio",
+      "author": "Kenney",
+      "sha256": "ceefeeeb6982838d78ac9059a845ca614b3bd94580a9a9127fd5834d6206f739"
+    },
+    {
+      "id": "low-three-tone",
+      "name": "Low Three Tone",
+      "category": "Impact",
+      "file": "lowThreeTone.ogg",
+      "duration": 1,
+      "bytes": 7035,
+      "license": "CC0-1.0",
+      "source": "Kenney Digital Audio",
+      "author": "Kenney",
+      "sha256": "b4b3bc7420e71bfbec49a6ea13b8c12d76a5751cbdf063d8a8ac017c0b1e1d87"
+    }
+  ]
 }
